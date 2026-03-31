@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry</title>
+
+
+    <link rel="stylesheet" href="/css/laundry.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <%- include('../layouts/header') %>
+
+        <div class="hero-text">
+            <h2>
+                Looking For The <br> "BEST LAUNDRY SERVICE?"
+            </h2>
+            <h1>WELCOME TO LAUNDRY</h1>
+        </div>
+
+        <div class="container">
+
+            <div class="left">
+
+                <hr>
+
+                <p class="highlight">
+                    Trusted By 40 Lac+ Customers <br>
+                    1500+ Stores Across 600+ Cities <br>
+                    <strong>Flat 20% Off On 1st Order</strong>
+                </p>
+
+                <hr>
+
+                <p class="subtext">Feel the Difference, Yourself!</p>
+
+                <form action="/user/laundry" method="POST">
+                    <input type="text" name="name" placeholder="Name" >
+                    <input type="text" name="number" placeholder="Phone Number">
+                    <input type="text" name="address" placeholder="Address">
+                    <button type="submit">Schedule Free Pick up</button>
+                </form>
+                <% if (typeof error !=='undefined' ) { %>
+                    <p class="error-msg">
+                        <%= error %>
+                    </p>
+                    <% } %>
+
+                        <% if (typeof success !=='undefined' ) { %>
+                            <p class="success-msg">
+                                <%= success %>
+                            </p>
+                            <% } %>
+            </div>
+
+            <div class="right">
+                <img src="/laundry-feature.png" alt="Laundry">
+            </div>
+        </div>
+        <hr class="hr">
+        <div class="services-section">
+            <h1 class="service-title">FULL RANGE OF LAUNDRY SERVICES</h1>
+            <div class="underline"></div>
+            <div class="service-container">
+                <div class="table-box">
+                    <table>
+                        <tr>
+                            <th>Wash & Fold</th>
+                            <th>Wash & Iron</th>
+                            <th>Woollen Laundry</th>
+                            <th>Express Laundry</th>
+                        </tr>
+
+                        <tr>
+                            <td>Flat 20% Off On 1st Order</td>
+                            <td>Flat 20% Off On 1st Order</td>
+                            <td>No Discount</td>
+                            <td>Double Charges</td>
+                        </tr>
+
+                        <tr class="gray">
+                            <td>Wash</td>
+                            <td>Wash</td>
+                            <td>Wash</td>
+                            <td>Wash</td>
+                        </tr>
+
+                        <tr>
+                            <td>Dry</td>
+                            <td>Dry</td>
+                            <td>Dry</td>
+                            <td>Dry</td>
+                        </tr>
+
+                        <tr class="gray">
+                            <td>Fold</td>
+                            <td>Steam Iron</td>
+                            <td>Fold</td>
+                            <td>Steam Iron</td>
+                        </tr>
+
+                        <tr>
+                            <td>Multi Packing</td>
+                            <td>Multi Packing</td>
+                            <td>Multi Packing</td>
+                            <td>Unit Packing</td>
+                        </tr>
+
+                        <tr class="gray">
+                            <td>48 Hrs Delivery</td>
+                            <td>48 Hrs Delivery</td>
+                            <td>48 Hrs Delivery</td>
+                            <td>Same Day Delivery</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="service-image">
+                    <img src="/Colorful-Laundry-Clothes.jpg" alt="Laundry">
+                </div>
+            </div>
+            <div class="service-text">
+                <p>
+                    We have the full portfolio of laundry services – be it laundry for daily home wear,
+                    office clothes or even for your woollen clothes (only washable woollen clothes are
+                    processed under woollen laundry service. Dry Clean only clothes can’t be processed).
+                </p>
+                <p>
+                    In all the laundry services, imported American machines are used to wash and dry the
+                    clothes. Then Italian equipment are used to steam iron the clothes, and give them crisp
+                    and wrinkle free finish. Express delivery option is available.
+                </p>
+            </div>
+        </div>
+        <div>
+            <hr>
+
+        </div>
+</body>
+
+</html>

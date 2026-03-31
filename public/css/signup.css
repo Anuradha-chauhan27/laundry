@@ -1,0 +1,87 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 110vh;
+
+    background: 
+        linear-gradient(rgba(43, 88, 118, 0.7), rgba(78, 67, 118, 0.7)), /* overlay */
+        url('/ColorfulLaundry.png'); /* your image */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Container */
+.signup-container {
+    height: calc(100vh - 60px); /* adjust for navbar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Title */
+.signup-container h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Form Card */
+.signup-form {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+.signup-form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Focus Effect */
+.signup-form input:focus {
+    border-color: #4e4376;
+    box-shadow: 0 0 5px rgba(78, 67, 118, 0.4);
+}
+
+/* Button */
+.signup-form button {
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background: #4e4376;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+.signup-form button:hover {
+    background: #2b5876;
+    transform: scale(1.05);
+}
+
+/* Error */
+.error-msg {
+    color: red;
+    font-size: 13px;
+    text-align: center;
+}

@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="/css/header.css">
+
+<nav class="navbar">
+
+    <div class="header">
+        <i class="fas fa-tshirt logo"></i>
+        <h1>LAUNDRY</h1>
+    </div>
+
+    <div class="nav-links">
+        <% if (!user || !user.role) { %>
+            <a href="/">Home</a>
+            <a href="/login">Login</a>
+
+            <% } else if (user.role==='admin' ) { %>
+                <a href="/admin/dashboard">Dashboard</a>
+                <a href="/admin/services">Add Services</a>
+                <a href="/admin/orderStatus">Order Status</a>
+                <a href="/logout">Logout</a>
+
+                <% } else if (user.role==='user' ) { %>
+                    <a href="/user/dashboard">Dashboard</a>
+                    <div class="dropdown">
+                        <a href="#">Services ▾</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a href="/user/laundry">Laundry</a></li>
+                            <li><a href="/user/dryclean">Dry Cleaning</a></li>
+                            <li><a href="/user/shoeclean">Shoe Cleaning</a></li>
+                            <li><a href="/user/leatherclean">Leather Cleaning</a></li>
+                            <li><a href="/user/curtainclean">Curtain Cleaning</a></li>
+                        </ul>
+                    </div>
+                    <a href="/user/orderStatus">Order Status</a>
+                    <a href="/logout">Logout</a>
+                    <% } %>
+    </div>
+
+</nav>

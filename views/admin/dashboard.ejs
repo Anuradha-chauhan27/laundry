@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/adminDashboard.css">
+</head>
+
+<body>
+
+    <%- include('../layouts/header') %>
+<div class="hero">
+    <img src="https://cdn-icons-png.flaticon.com/512/995/995053.png"alt="Laundry" class="hero-img">
+    <h1>Order Management</h1>
+</div>
+<div class="card-container">
+    <div class="card blue">
+        <i class="fas fa-box-open"></i>
+        <h2>Total Orders</h2>
+        <p>50</p>
+    </div>
+
+    <div class="card green">
+        <i class="fas fa-clock"></i>
+        <h2>Pending Orders</h2>
+        <p>20</p>
+    </div>
+
+    <div class="card orange">
+        <i class="fas fa-check-circle"></i>
+        <h2>Delivered Orders</h2>
+        <p>30</p>
+    </div>
+
+</div>
+
+</body>
+</html>
