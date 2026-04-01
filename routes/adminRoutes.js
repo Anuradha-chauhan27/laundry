@@ -4,7 +4,7 @@ const router = express.Router();
 router.use(express.urlencoded({extended:true}));
 
 const { isLoggedIn, isAdmin } = require('../middlewares/authenticate');
-const adminController = require('../controllers/adminController');
+const {adminController} = require('../controllers');
 
 router.get('/dashboard', isLoggedIn, isAdmin, adminController.getAdminDashboard);
 

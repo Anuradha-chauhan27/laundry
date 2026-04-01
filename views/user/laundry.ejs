@@ -40,9 +40,9 @@
                 <p class="subtext">Feel the Difference, Yourself!</p>
 
                 <form action="/user/laundry" method="POST">
-                    <input type="text" name="name" placeholder="Name" >
-                    <input type="text" name="number" placeholder="Phone Number">
-                    <input type="text" name="address" placeholder="Address">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="text" name="number" placeholder="Phone Number" required>
+                    <input type="text" name="address" placeholder="Address" required>
                     <button type="submit">Schedule Free Pick up</button>
                 </form>
                 <% if (typeof error !=='undefined' ) { %>
@@ -59,7 +59,7 @@
             </div>
 
             <div class="right">
-                <img src="/laundry-feature.png" alt="Laundry">
+                <img src="/img/laundry-feature.png" alt="Laundry">
             </div>
         </div>
         <hr class="hr">
@@ -120,7 +120,7 @@
                     </table>
                 </div>
                 <div class="service-image">
-                    <img src="/Colorful-Laundry-Clothes.jpg" alt="Laundry">
+                    <img src="/img/Colorful-Laundry-Clothes.jpg" alt="Laundry">
                 </div>
             </div>
             <div class="service-text">

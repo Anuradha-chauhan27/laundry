@@ -5,19 +5,29 @@ const { isLoggedIn } = require('../middlewares/authenticate');
 
 router.use(express.urlencoded({ extended: true }));
 
-const loginController = require('../controllers/authController');
-const signupController = require('../controllers/authController');
+const {authController}= require('../controllers');
 
-router.get('/signup', signupController.showSignup);
-router.post('/signup', signupController.postUser);
+
+router.get('/signup', authController.showSignup);
+router.post('/signup', authController.postUser);
 
 router.get('/', isLoggedIn, (req, res) => {
     console.log(req.user);
     res.render('welcome', { user: req.user.username });
 });
 
-router.get('/login', loginController.showLogin);
-router.post('/login', loginController.postlogin);
+router.get('/forgotPassword', (req, res) => {
+    res.render('forgotPassword', { error: null });
+});
+
+router.get('/login', authController.showLogin);
+router.post('/login', authController.postlogin);
+
+router.post('/forgotPassword', authController.forgotPassword);
+
+router.post('/verifyOtp', authController.verifyOtp);
+
+router.post('/resetPassword', authController.resetPassword);
 
 router.get('/logout', (req, res) => {
 

@@ -4,7 +4,7 @@ const cors = require("cors")
 const app = express();
 const session = require('express-session');
 const path = require('path');
-const ConnectDb = require('./config/db');
+const ConnectDb = require('./config');
 
 ConnectDb();
 app.use(cors());
